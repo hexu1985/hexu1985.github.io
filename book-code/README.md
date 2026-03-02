@@ -30,6 +30,7 @@
     - [TCP/IP网络编程](https://github.com/hexu1985/network-programming-examples/tree/master/Passionate.TCP.IP.Socket.Programming)
     - [TCP/IP高效编程](https://github.com/hexu1985/network-programming-examples/tree/master/Effective.TCP.IP.Programming)
     - [TCP/IP Sockets编程](https://github.com/hexu1985/network-programming-examples/tree/master/TCP.IP.Sockets.In.C)
+    - [图解Linux网络编程](https://github.com/hexu1985/network-programming-examples/tree/master/Diagrammatize.Linux.Network.Programming)
 + C++
     - [Boost Asio C++ Network Programming Cookbook](https://github.com/hexu1985/network-programming-examples/tree/master/Asio.Cpp.Network.Programming.Cookbook)
     - [Boost Asio C++ Network Programming](https://github.com/hexu1985/network-programming-examples/tree/master/Asio.Cpp.Network.Programming)
@@ -53,8 +54,10 @@
     - [数据结构(Python语言描述)](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Fundamentals.Of.Python.Data.Structures)
     - [Python算法教程](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Python.Algorithms)
     - [Python数据结构和算法实战](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Hands.On.Data.Structures.And.Algorithms.With.Python)
+    - [数据结构与算法 Python语言实现](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Data.Structures.And.Algorithms.In.Python)
     - [Python数据结构与算法分析](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Problem.Solving.With.Algorithms.And.Data.Structures.Using.Python)
-+ Other
+    - [算法入门：用python编程和实践！](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Introduction.To.Algorithms.Using.Python)
+    - [明解Python算法与数据结构](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/New.Meikai.Python.Algorithm)
     - [算法图解](https://github.com/hexu1985/data-structures-and-algorithms-examples/tree/master/Grokking.Algorithms)
 
 ### [C编程](https://github.com/hexu1985/c-programming-examples)
@@ -77,6 +80,7 @@
     - [学习C++20](https://github.com/hexu1985/cpp-programming-examples/tree/master/Cpp.20.For.Programmers)
     - [C++20编程技巧](https://github.com/hexu1985/cpp-programming-examples/tree/master/Cpp.20.Recipes)
     - [现代C++编程实战](https://github.com/hexu1985/cpp-programming-examples/tree/master/Modern.Cpp.Programming.Cookbook)
+    - [现代C++编程 从入门到实践](https://github.com/hexu1985/cpp-programming-examples/tree/master/Cpp.Crash.Course)
 + 标准库
     - [标准C++输入输出流与本地化](https://github.com/hexu1985/cpp-programming-examples/tree/master/Standard.Cpp.IOStreams.And.Locales)
     - [C++标准库](https://github.com/hexu1985/cpp-programming-examples/tree/master/The.Cpp.Standard.Library)
