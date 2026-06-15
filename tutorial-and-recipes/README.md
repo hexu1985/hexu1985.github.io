@@ -21,6 +21,8 @@
       [<kbd>backups</kbd>](https://gitee.com/hexu1985/Boost.Cpp.Library.Recipes)
 
 ### Develop Tools
+- [Perf Tutorial](https://github.com/hexu1985/Perf.Tutorial)
+      [<kbd>backups</kbd>](https://gitee.com/hexu1985/Perf.Tutorial)
 - [x] [ASan Tutorial](https://github.com/hexu1985/ASan.Tutorial) <kbd>new!</kbd>
       [<kbd>backups</kbd>](https://gitee.com/hexu1985/ASan.Tutorial)
 - [x] [GDB Tutorial](https://github.com/hexu1985/GDB.Tutorial)
