@@ -16,10 +16,6 @@
 - [Linux程序设计](https://github.com/hexu1985/system-programming-examples/tree/master/Beginning.Linux.Programming)
 - [Linux/UNIX系统编程手册](https://github.com/hexu1985/system-programming-examples/tree/master/Linux.Programming.Interface)
 - [POSIX多线程程序设计](https://github.com/hexu1985/system-programming-examples/tree/master/Programming.With.POSIX.Threads)
-- [深入理解计算机系统](https://github.com/hexu1985/system-programming-examples/tree/master/Computer.Systems)
-- [Linux是怎样工作的](https://github.com/hexu1985/system-programming-examples/tree/master/Linux.In.Practice)
-- [操作系统导论](https://github.com/hexu1985/system-programming-examples/tree/master/Operating.Systems.Three.Easy.Pieces)
-- [计算机是如何工作的](https://github.com/hexu1985/system-programming-examples/tree/master/How.Computers.Really.Work)
 - [Linux系统编程](https://github.com/hexu1985/system-programming-examples/tree/master/Linux.System.Programming.Techniques)
 - [并行计算与高性能计算](https://github.com/hexu1985/system-programming-examples/tree/master/Essentials.Of.Parallel.Computing)
 
@@ -183,6 +179,13 @@
 - [lex与yacc](https://github.com/hexu1985/compilers-principles-examples/tree/master/Lex.And.Yacc)
 - [flex与bison](https://github.com/hexu1985/compilers-principles-examples/tree/master/Flex.And.Bison)
 
+### [操作系统原理](https://github.com/hexu1985/operating-system-principles-examples)
+- [深入理解计算机系统](https://github.com/hexu1985/operating-system-principles-examples/tree/master/Computer.Systems)
+- [Linux是怎样工作的](https://github.com/hexu1985/operating-system-principles-examples/tree/master/Linux.In.Practice)
+- [操作系统导论](https://github.com/hexu1985/operating-system-principles-examples/tree/master/Operating.Systems.Three.Easy.Pieces)
+- [计算机是如何工作的](https://github.com/hexu1985/operating-system-principles-examples/tree/master/How.Computers.Really.Work)
+- [深入理解Linux进程与内存](https://github.com/hexu1985/operating-system-principles-examples/tree/master/Deep.Linux.Process.Memory)
+
 ### [软件调试](https://github.com/hexu1985/debugging-examples)
 - [软件调试实战](https://github.com/hexu1985/debugging-examples/tree/master/Developer.Guide.To.Debugging)
 - [软件调试的艺术](https://github.com/hexu1985/debugging-examples/tree/master/Art.Of.Debugging.With.GDB)
@@ -251,4 +254,3 @@
       [<kbd>backups</kbd>](https://gitee.com/hexu1985/Learning.Robot.Programming.With.Ros)
 - [Python树莓派编程 从零开始](https://github.com/hexu1985/Programming.The.Raspberry.Pi)
       [<kbd>backups</kbd>](https://gitee.com/hexu1985/Programming.The.Raspberry.Pi)
-
