@@ -95,6 +95,7 @@
     - [C++嵌入式开发实例精解](https://github.com/hexu1985/cpp-programming-examples/tree/master/Embedded.Programming.With.Modern.Cpp.Cookbook)
     - [CPU眼里的C/C++](https://github.com/hexu1985/cpp-programming-examples/tree/master/C.And.Cpp.In.The.Eyes.Of.CPU)
     - [高级C/C++编译技术](https://github.com/hexu1985/cpp-programming-examples/tree/master/Advanced.C.And.Cpp.Compiling)
+    - [C++高性能编程](https://github.com/hexu1985/cpp-programming-examples/tree/master/Cpp.High.Performance)
 
 ### [C++ Qt](https://github.com/hexu1985/qt-gui-programming-examples) 
 + Qt4
